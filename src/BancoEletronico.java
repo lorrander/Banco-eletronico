@@ -50,7 +50,7 @@ public class BancoEletronico {
                     }
                 case 4:
                     System.out.println("obrigado  por ussar nosso banco");
-                    break;1
+                    break;
                 default:
                     System.out.println("opção onvalida tente novamente!!!");
 
